@@ -1,5 +1,4 @@
-## DORKING SETTINGS
+## Dorking settings
 
 
-## DORKING QUERIES
-
+## Dorking queries
