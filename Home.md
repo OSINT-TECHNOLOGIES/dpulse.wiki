@@ -1,4 +1,4 @@
-## Welcome to the DPULSE wiki!
+## Welcome to DPULSE wiki!
 
 Here you can find more information about how DPULSE works. The most frequently asked questions that user may have are divided into separate sections.
 
