@@ -11,3 +11,5 @@ Here you can find more information about how DPULSE works. The most frequently a
 [DPULSE CLI colors and their meanings](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-interface-colors-meaning)
 
 [What is DPULSE report storage database and how to interact with it](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-report-storage-database)
+
+[DPULSE error codes and possible fixes](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-error-codes-and-possible-fixes)
