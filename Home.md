@@ -8,6 +8,6 @@ Here you can find more information about how DPULSE works. The most frequently a
 
 [What's inside DPULSE config, how do config's parameters affect the programm and how to properly edit them](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-config-parameters-and-their-meanings)
 
-[DPULSE CLI colors and their meanings](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-interface's-colors-meaning)
+[DPULSE CLI colors and their meanings](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-interface-colors-meaning)
 
 [What is DPULSE report storage database and how to interact with it](https://github.com/OSINT-TECHNOLOGIES/dpulse/wiki/DPULSE-report-storage-database)
