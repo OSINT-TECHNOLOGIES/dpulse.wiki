@@ -5,3 +5,7 @@ _**PageSearch**_ is a feature that allows you to inspect subdomains (which DPULS
 # What you can gather using PageSearch
 
 This part will be posted when DPULSE PageSearch full release will be published
+
+# Examples
+
+This part will be posted when DPULSE PageSearch full release will be published
